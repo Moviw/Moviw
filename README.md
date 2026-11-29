@@ -21,26 +21,26 @@
 </div>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-710%20hrs%2042%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-712%20hrs%2030%20mins-blue?style=flat)
 
 **I'm a Night 🦉** 
 
 ```text
-🌞 Morning                170 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.07 % 
-🌆 Daytime                304 commits         ███████░░░░░░░░░░░░░░░░░░   28.73 % 
-🌃 Evening                249 commits         ██████░░░░░░░░░░░░░░░░░░░   23.53 % 
-🌙 Night                  335 commits         ████████░░░░░░░░░░░░░░░░░   31.66 % 
+🌞 Morning                158 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.37 % 
+🌆 Daytime                258 commits         ███████░░░░░░░░░░░░░░░░░░   26.74 % 
+🌃 Evening                225 commits         ██████░░░░░░░░░░░░░░░░░░░   23.32 % 
+🌙 Night                  324 commits         ████████░░░░░░░░░░░░░░░░░   33.58 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   196 commits         █████░░░░░░░░░░░░░░░░░░░░   18.53 % 
-Tuesday                  134 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.67 % 
-Wednesday                140 commits         ███░░░░░░░░░░░░░░░░░░░░░░   13.23 % 
-Thursday                 175 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.54 % 
-Friday                   177 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.73 % 
-Saturday                 105 commits         ██░░░░░░░░░░░░░░░░░░░░░░░   09.92 % 
-Sunday                   131 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.38 % 
+Monday                   167 commits         ████░░░░░░░░░░░░░░░░░░░░░   17.31 % 
+Tuesday                  124 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.85 % 
+Wednesday                136 commits         ████░░░░░░░░░░░░░░░░░░░░░   14.09 % 
+Thursday                 159 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.48 % 
+Friday                   163 commits         ████░░░░░░░░░░░░░░░░░░░░░   16.89 % 
+Saturday                 93 commits          ██░░░░░░░░░░░░░░░░░░░░░░░   09.64 % 
+Sunday                   123 commits         ███░░░░░░░░░░░░░░░░░░░░░░   12.75 % 
 ```
 
 
@@ -50,25 +50,25 @@ Sunday                   131 commits         ███░░░░░░░░�
 🕑︎ Time Zone: Asia/Tokyo
 
 💬 Programming Languages: 
-Markdown                 5 hrs 14 mins       ███████████░░░░░░░░░░░░░░   44.08 % 
-Other                    4 hrs 43 mins       ██████████░░░░░░░░░░░░░░░   39.67 % 
-JSON                     29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.09 % 
-Image (svg)              26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.71 % 
-Python                   17 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
+Other                    4 hrs 22 mins       ████████████░░░░░░░░░░░░░   49.26 % 
+Markdown                 2 hrs 38 mins       ███████░░░░░░░░░░░░░░░░░░   29.76 % 
+Python                   31 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.88 % 
+JSON                     29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.47 % 
+Image (svg)              26 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.96 % 
 
 💻 Operating System: 
-Mac                      7 hrs 36 mins       ████████████████░░░░░░░░░   63.99 % 
-Linux                    4 hrs 16 mins       █████████░░░░░░░░░░░░░░░░   36.01 % 
+Mac                      4 hrs 30 mins       █████████████░░░░░░░░░░░░   50.71 % 
+Linux                    4 hrs 23 mins       ████████████░░░░░░░░░░░░░   49.29 % 
 ```
 
 **I Mostly Code in Python** 
 
 ```text
-Python                   22 repos            ██████████████░░░░░░░░░░░   57.89 % 
-TypeScript               3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   07.89 % 
-Astro                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
-TeX                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
-Shell                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.63 % 
+Python                   21 repos            ██████████████░░░░░░░░░░░   56.76 % 
+TypeScript               3 repos             ██░░░░░░░░░░░░░░░░░░░░░░░   08.11 % 
+Astro                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
+TeX                      1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
+Shell                    1 repo              █░░░░░░░░░░░░░░░░░░░░░░░░   02.70 % 
 ```
 
 
