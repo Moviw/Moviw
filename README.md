@@ -12,7 +12,7 @@
 
 ### System & Developer Tools
 
-![Linux, Ubuntu, Docker, AWS, Raspberry Pi, Bash, Git, GitHub, VS Code, Vim](assets/toolbox/system.svg)
+![Linux, Ubuntu, Docker, AWS, Raspberry Pi, Bash, Git, GitHub, VS Code, Vim](assets/toolbox/system-and-dev.svg)
 
 ### AI
 
